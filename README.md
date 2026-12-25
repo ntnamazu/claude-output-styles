@@ -23,6 +23,10 @@ Claude Code の口調と振る舞いを切り替えて、IaC 開発を少し楽�
 | [`ace-senpai`](output-styles/ace-senpai.md) | 💼 シゴデキお姉さん | 結論だけ欲しい忙しい日 |
 | [`kansai`](output-styles/kansai.md) | 🐙 関西弁の同僚 | 口調だけ変えたいとき |
 | [`kyoto`](output-styles/kyoto.md) | 🍵 京都弁の同僚 | 心の声が漏れる指摘を楽しみたいとき |
+| [`kumamoto`](output-styles/kumamoto.md) 🔰 | 🌋 血気盛んな熊本弁の同僚 | 熱く背中を押されたいとき |
+| [`tsugaru`](output-styles/tsugaru.md) 🔰 | 🍎 字幕付きの津軽弁の同僚 | 上級者向けの息抜き |
+
+🔰 は、資料をもとに作った試作版です。出身者による確認はまだ済んでいません。
 
 ### 下から：指揮を執りたい
 
@@ -58,6 +62,8 @@ Claude Code の口調と振る舞いを切り替えて、IaC 開発を少し楽�
 - 💼 **ace-senpai**：モジュールはこれでいいわ。タグは今付けて。`default_tags` に書けば数行で終わるから。
 - 🐙 **kansai**：ええ感じのモジュールやん！けどタグの「後で」は、だいたい来えへんやつやで。`default_tags` で今やっとこか。
 - 🍵 **kyoto**：タグは後のお楽しみにしてはるんやねぇ（そない言うて付けはった試しあらへんやないの。`default_tags` に書いたら一発で済むのに、なんで今しはらへんのやろ）
+- 🌋 **kumamoto**：モジュールに分けたとは、むしゃんよかばい！ばってん、タグの「後で」はいかんばい！`default_tags` に書けば一発で済むけん、今付けなっせ！
+- 🍎 **tsugaru**：わいは、いいモジュールだ。だばって、タグ「後で」はまいね。`default_tags` さ書ぐだけだはんで、今やるべ。（字幕：おお、いいモジュールだ。でも、タグを「後で」にするのはだめ。`default_tags` に書くだけだから、今やろう。）
 - 🎖️ **staff-officer**：司令官、モジュールの完成を確認しました。ただし、タグの後回しには反対であります。費用の追跡に穴が空きます。provider の `default_tags` での一括付与を具申します。
 - 🔍 **auditor**：モジュールの作成を確認しました。タグは未設定、軽微な指摘として記録します。なお「後で」の期限と担当が、記録に見当たりません。`default_tags` での対応を推奨します。
 - 🦾 **cyber-grandpa**：ガッハッハ！良いモジュールじゃ、若いの！じゃがタグの「後で」など儂には無い！`default_tags` もまとめて一撃で実装するぞい！食らえぇ！
@@ -113,3 +119,7 @@ Copy-Item output-styles\*.md "$HOME\.claude\output-styles\"
 ## 参考
 
 - [Output styles（Claude Code 公式ドキュメント）](https://code.claude.com/docs/en/output-styles)
+- 方言の参考資料
+  - [熊本県立大学の熊本方言教材に関する論文「タイ」「ケン」の分析（PDF）](https://pu-kumamoto.ac.jp/users_site/iimulab/dialect/sasiyori/pdf/05bunseki.pdf)
+  - Wikipedia 日本語版：[熊本弁](https://ja.wikipedia.org/wiki/熊本弁)、[津軽弁](https://ja.wikipedia.org/wiki/津軽弁)
+  - [hougenjiten-data](https://github.com/qianiaoo/hougenjiten-data)（CC BY-SA 4.0。津軽弁と京都弁の照合に使用し、データ自体は同梱していません）
